@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RecoverFlow — Recovery workspace</title><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/workspace.css">
+<script defer src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.js"></script>
+<script defer src="/static/app.js"></script></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="#overview"><span class="mark"><i data-lucide="arrow-up-right"></i></span>RecoverFlow</a>
+  <nav aria-label="Workspace">
+    <div class="nav-label">Core Operations</div>
+    <a href="#overview"><i data-lucide="layout-dashboard"></i>Overview</a>
+    <a href="#claims"><i data-lucide="receipt-text"></i>Recovery Claims</a>
+    <a href="#clients"><i data-lucide="users"></i>Clients</a>
+    <a href="#reports"><i data-lucide="chart-no-axes-combined"></i>Reports</a>
+    <div class="nav-label">Infrastructure</div>
+    <a href="#integration"><i data-lucide="plug"></i>Claude Integration</a>
+  </nav>
+  <div class="sidebar-foot"><span class="avatar"><i data-lucide="shield-check"></i></span><div><strong>Public sandbox</strong><small>Fictional data only</small></div></div>
+</aside>
+<main class="workspace">
+  <header class="top">
+    <div class="workspace-control">
+      <details class="workspace-menu"><summary><span class="workspace-icon"><i data-lucide="building-2"></i></span><strong>Demo Workspace</strong><i data-lucide="chevrons-up-down"></i></summary><div>Public demonstration workspace. Use fictional data only.</div></details>
+      <i class="crumb-arrow" data-lucide="chevron-right"></i><span id="crumb">Overview</span>
+    </div>
+    <div class="top-tools">
+      <a class="badge service-status" id="service-status" href="/health" title="Application and database health"><b></b> App health · Checking</a>
+      <span class="badge currency">INR</span>
+      <button class="primary" data-new><i data-lucide="plus"></i>New claim</button>
+      <div class="profile" aria-label="Demo operator"><span class="avatar">DO</span><strong>Demo operator</strong></div>
+    </div>
+  </header>
+  <div id="content" class="content" aria-live="polite"><div class="panel">Loading workspace…</div></div>
+</main>
+<dialog id="dialog"></dialog><div id="toast" role="status"></div>
+</body></html>

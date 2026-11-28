@@ -1,0 +1,7 @@
+FICTIONAL DEMO RECEIPTS — Northstar Studio / Client rollout
+
+DEMO-001 | 2026-11-01 | Meta Ads | INR 12,000 | approved client campaign
+DEMO-002 | 2026-11-02 | Canva | INR 1,500 | project-specific subscription
+DEMO-003 | 2026-11-03 | Uber | INR 850 | client meeting
+DEMO-004 | 2026-11-04 | Starbucks | INR 650 | internal employee meal
+DEMO-005 | 2026-11-05 | Amazon | INR 2,500 | office keyboard
